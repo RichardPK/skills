@@ -11,9 +11,9 @@ metadata:
 
 Draft the user's timesheet for one week using their connected tools, ask about anything you can't work out, then write it where they log time.
 
-## Config file
+## Config
 
-Keep the user's setup in `timesheet-config.md`, in the same folder as this skill. It holds:
+Keep the user's setup somewhere that will still be there next time, and tell the user where. It holds:
 
 - **Timesheet tool**: where hours are tracked (Minutedoc/other tracking software, Google Sheets, a local spreadsheet, ...) and how to submit (connector, or a file to import).
 - **Working week**: days, expected hours per day, time zone.
@@ -22,7 +22,7 @@ Keep the user's setup in `timesheet-config.md`, in the same folder as this skill
 - **Rules**: rounding, minimum entry length, anything else the agency requires.
 - **Sources**: which connected tools to read.
 
-If the file is missing, run first-run setup. Otherwise run the weekly timesheet.
+If you can't find a config, run first-run setup. Otherwise run the weekly timesheet.
 
 ## First-run setup
 
@@ -30,7 +30,7 @@ If the file is missing, run first-run setup. Otherwise run the weekly timesheet.
 2. Ask where they log time and confirm you are able to write to it. Confirm how entries must look.
 3. Read the last 2–4 weeks of activity and propose a list of clients and projects with their clues.
 4. Ask the user to correct the list and add project codes.
-5. Write `timesheet-config.md` and show it to the user.
+5. Save the config, show it to the user, and tell them where it is.
 
 ## Weekly timesheet
 
