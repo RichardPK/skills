@@ -27,7 +27,7 @@ If you can't find the config, run first-run setup. Otherwise run the weekly time
 ## First-run setup
 
 1. Check which tools are connected for sources (calendar, email, meeting minutes, chat, shared drive, task tracker, code host). Tell the user what you can and can't see.
-2. Ask where they log time. For a local spreadsheet, edit the file. Otherwise find a connector (MCP server) for that tool, and help the user add one if none is connected. Confirm you can write to it, and how entries must look. If no connector can write time entries, tell the user they will enter the hours themselves.
+2. Ask where they log time and find a way to write to it, preferring a connector (MCP server). Confirm how entries must look.
 3. Read the last 2–4 weeks of activity and propose a list of clients and projects with their clues.
 4. Ask the user to correct the list and add project codes.
 5. Save the config, show it to the user, and tell them where it is.
