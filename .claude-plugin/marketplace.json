@@ -1,0 +1,19 @@
+{
+  "name": "radical-futures",
+  "owner": {
+    "name": "Radical Futures"
+  },
+  "metadata": {
+    "description": "Agent skills by Radical Futures",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "timesheets",
+      "description": "Drafts your weekly timesheet from your calendar, email, chat and task tools.",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/timesheets"]
+    }
+  ]
+}

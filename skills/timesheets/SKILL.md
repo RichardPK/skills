@@ -1,6 +1,10 @@
 ---
 name: timesheets
 description: Draft and fill in a weekly timesheet using calendar, email, chat and task tools. Use when the user asks to "do my timesheet", "fill in my hours" etc.
+license: MIT
+metadata:
+  author: Radical Futures
+  version: "0.1.0"
 ---
 
 # Timesheets

@@ -10,8 +10,18 @@ Agent skills by Radical Futures.
 
 **Claude app or claude.ai:** download the skill's `SKILL.md`, then go to Customize → Skills → Add → Upload skill.
 
+**Claude Code, as a plugin:**
+
+```
+/plugin install timesheets --marketplace RichardPK/skills
+```
+
 **Claude Code, Cursor, Codex and other coding agents:**
 
 ```
 npx skills add RichardPK/skills --skill timesheets
 ```
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).
