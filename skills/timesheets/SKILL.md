@@ -15,7 +15,7 @@ Draft the user's timesheet for one week using their connected tools, ask about a
 
 Save the config where you can read it next time. It holds:
 
-- **Timesheet tool**: where hours are tracked (Minutedoc/other tracking software, Google Sheets, a local spreadsheet, ...) and how to submit (connector, or a file to import).
+- **Timesheet tool**: where hours are tracked (MinuteDock, Harvest, Google Sheets, a local spreadsheet, ...) and how you write to it.
 - **Working week**: days, expected hours per day, time zone.
 - **Clients and projects**: for each project, its code and the clues that show a piece of work belongs to it (email domains, people, Slack channels, calendar keywords, repos, ticket prefixes), and whether it is billable.
 - **Internal codes**: admin, internal meetings, holiday, sick.
@@ -27,7 +27,7 @@ If you can't find the config, run first-run setup. Otherwise run the weekly time
 ## First-run setup
 
 1. Check which tools are connected for sources (calendar, email, meeting minutes, chat, shared drive, task tracker, code host). Tell the user what you can and can't see.
-2. Ask where they log time and confirm you are able to write to it. Confirm how entries must look.
+2. Ask where they log time. For a local spreadsheet, edit the file. Otherwise find a connector (MCP server) for that tool, and help the user add one if none is connected. Confirm you can write to it, and how entries must look. If no connector can write time entries, tell the user they will enter the hours themselves.
 3. Read the last 2–4 weeks of activity and propose a list of clients and projects with their clues.
 4. Ask the user to correct the list and add project codes.
 5. Save the config, show it to the user, and tell them where it is.
@@ -38,13 +38,7 @@ If you can't find the config, run first-run setup. Otherwise run the weekly time
 2. **Gather activity** from each source in the config: meetings, emails sent, messages, assets created, calendar events, tickets touched, commits etc.
 3. **Match activity to projects** using the config.
 4. **Build a draft** of hours per day per project.
-5. **Ask about gaps and guesses**: unaccounted time, and entries you matched with low confidence. Ask short questions, a few at a time.
+5. **Ask about gaps and guesses**: unaccounted time, and entries you matched with low confidence. Don't fill gaps yourself. Ask short questions, a few at a time.
 6. **Show the final draft** and get the user's OK.
-7. **Submit** through the timesheet tool's connector, or produce a file in its import format.
+7. **Submit** through the timesheet tool's connector. Check which entries already exist first, so nothing is logged twice. If you can't write to the tool, show the final timesheet for the user to enter.
 8. **Update the config** with anything new you learned (a new client, a new clue).
-
-## Rules
-
-- Never invent hours. If you don't know, ask.
-- Never submit without the user's OK.
-- Keep client data out of anything except the user's own tools.
