@@ -13,7 +13,7 @@ Draft the user's timesheet for one week using their connected tools, ask about a
 
 ## Config
 
-Keep the user's setup somewhere that will still be there next time, and tell the user where. It holds:
+Save the config where you can read it next time. It holds:
 
 - **Timesheet tool**: where hours are tracked (Minutedoc/other tracking software, Google Sheets, a local spreadsheet, ...) and how to submit (connector, or a file to import).
 - **Working week**: days, expected hours per day, time zone.
@@ -22,7 +22,7 @@ Keep the user's setup somewhere that will still be there next time, and tell the
 - **Rules**: rounding, minimum entry length, anything else the agency requires.
 - **Sources**: which connected tools to read.
 
-If you can't find a config, run first-run setup. Otherwise run the weekly timesheet.
+If you can't find the config, run first-run setup. Otherwise run the weekly timesheet.
 
 ## First-run setup
 
