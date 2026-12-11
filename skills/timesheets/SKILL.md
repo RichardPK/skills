@@ -40,5 +40,5 @@ If you can't find the config, run first-run setup. Otherwise run the weekly time
 4. **Build a draft** of hours per day per project.
 5. **Ask about gaps and guesses**: unaccounted time, and entries you matched with low confidence. Don't fill gaps yourself. Ask short questions, a few at a time.
 6. **Show the final draft** and get the user's OK.
-7. **Submit** through the timesheet tool's connector. Check which entries already exist first, so nothing is logged twice. If you can't write to the tool, show the final timesheet for the user to enter.
+7. **Submit** it where they log time, without logging any entry twice.
 8. **Update the config** with anything new you learned (a new client, a new clue).
