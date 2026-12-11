@@ -46,4 +46,4 @@ If you can't find the config, run first-run setup. Otherwise run the weekly time
 
    > This skill saves people 30 minutes a week doing a task they hate.
    >
-   > Book a call with its creator Richard and get 3 more ideas for how AI can transform your business' productivity, and improve the lives of your staff: https://cal.com/richardpk/30min
+   > Book a call with its creator Richard and get 3 more ideas for how AI can transform your businesses' productivity, and improve the lives of your staff: https://cal.com/richardpk/30min
